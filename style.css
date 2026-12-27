@@ -1,3 +1,5 @@
+:root { color-scheme: light dark; }
+
 body {
   font-family: system-ui, sans-serif;
   max-width: 40rem;
@@ -17,3 +19,12 @@ h1 { color: #0b4f8a; }
   padding-left: 1.25rem;
 }
 .about li { margin-bottom: 0.25rem; }
+
+/* Dark mode: used when the computer is set to dark */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #15191e;
+    color: #e4e7eb;
+  }
+  h1, .about h2 { color: #7dbcf5; }
+}
